@@ -42,7 +42,7 @@ jobs:
           username: ${{ secrets.EC2_USER }}
           key: ${{ secrets.EC2_SSH_KEY }}
           script: |
-            cd ~/app   # your project folder on EC2
+            cd ~/smartail-assignment   # your project folder on EC2
             git pull origin main || true
             sudo docker-compose pull
             sudo docker-compose up -d --build
